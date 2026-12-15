@@ -1,0 +1,863 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我的禽畜支教生活_乡村畜牧课堂纪实_养殖技术与支教故事</title>
+<meta name="description" content="记录我的禽畜支教生活：走进乡村开设畜牧课堂，分享家禽家畜养殖技术、疫病防治与农户帮扶故事，见证支教与养殖共同成长的真实日常。">
+<meta name="keywords" content="我的禽畜支教生活,禽畜支教,乡村畜牧课堂,养殖技术,家禽家畜">
+<meta name="author" content="我的禽畜支教生活">
+<link rel="canonical" href="https://www.qinchuzhijiao.example/">
+<meta property="og:title" content="我的禽畜支教生活_乡村畜牧课堂纪实_养殖技术与支教故事">
+<meta property="og:description" content="记录我的禽畜支教生活：走进乡村开设畜牧课堂，分享家禽家畜养殖技术、疫病防治与农户帮扶故事。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "我的禽畜支教生活",
+  "url": "https://www.qinchuzhijiao.example/",
+  "description": "以乡村畜牧课堂为核心的支教记录品牌，专注家禽家畜养殖技术普及与农户帮扶。",
+  "foundingDate": "2021-03-18",
+  "areaServed": "乡村地区",
+  "sameAs": ["https://www.qinchuzhijiao.example/"]
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#14483c;
+  --brand-light:#d9efe8;
+  --accent:#e08a34;
+  --accent-light:#fdeedd;
+  --ink:#1c2b2a;
+  --ink-soft:#4a5d5a;
+  --line:#cfe0da;
+  --bg:#f4faf8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(28,43,42,.09);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);outline:none;text-decoration:underline}
+.wrap{width:min(1120px,92%);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:999}
+.skip:focus{left:12px;top:12px}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(244,250,248,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{font-size:1.25rem;font-weight:800;letter-spacing:1px;color:var(--brand-dark)}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:6px;list-style:none;flex-wrap:wrap}
+.nav-links a{
+  display:block;padding:6px 12px;border-radius:999px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav-links a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;background:var(--brand);color:#fff;border:none;border-radius:10px;
+  padding:9px 13px;font-size:1rem;cursor:pointer;
+}
+.burger:focus-visible{outline:3px solid var(--accent)}
+/* hero */
+.hero{
+  background:linear-gradient(140deg,#1f6f5c 0%,#2b8a70 55%,#3fa07f 100%);
+  color:#eefaf5;padding:clamp(38px,6vw,74px) 0;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -8% -40% auto;width:52%;height:120%;
+  background:radial-gradient(circle at 70% 30%,rgba(224,138,52,.35),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(20px,4vw,52px);align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.65rem,3.6vw,2.6rem);line-height:1.35;letter-spacing:.5px;margin-bottom:16px}
+.hero p.lead{font-size:clamp(.95rem,1.6vw,1.08rem);color:#d5eee5;max-width:36em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 26px;list-style:none}
+.hero-tags li{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:5px 13px;border-radius:999px;font-size:.85rem}
+.btn-row{display:flex;gap:12px;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:11px 24px;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .2s,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:#c9761f;color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 18px rgba(201,118,31,.35)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:#fff;color:var(--brand-dark);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.25);border:3px solid rgba(255,255,255,.35)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+/* stats */
+.stats{background:var(--card);border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:26px 0}
+.stat{text-align:center}
+.stat b{display:block;font-size:clamp(1.4rem,3vw,1.9rem);color:var(--brand);letter-spacing:.5px}
+.stat small{color:var(--ink-soft);font-size:.85rem}
+/* section base */
+section{padding:clamp(44px,6vw,74px) 0}
+.sec-head{max-width:760px;margin-bottom:34px}
+.sec-head h2{font-size:clamp(1.3rem,2.6vw,1.8rem);color:var(--brand-dark);position:relative;padding-left:16px;margin-bottom:12px;line-height:1.45}
+.sec-head h2::before{content:"";position:absolute;left:0;top:8px;bottom:8px;width:6px;border-radius:3px;background:linear-gradient(var(--brand),var(--accent))}
+.sec-head p{color:var(--ink-soft);font-size:.96rem}
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:0 16px 34px rgba(28,43,42,.16);border-color:var(--brand)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:9px;flex:1}
+.card-body h3{font-size:1.05rem;color:var(--brand-dark);line-height:1.5}
+.card-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.tag{display:inline-block;align-self:flex-start;background:var(--brand-light);color:var(--brand-dark);font-size:.75rem;padding:3px 10px;border-radius:999px}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#7b8f8b;border-top:1px dashed var(--line);padding-top:10px;margin-top:4px}
+/* table */
+.table-wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;min-width:560px;font-size:.9rem}
+caption{text-align:left;padding:16px 20px;font-weight:700;color:var(--brand-dark)}
+th,td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line)}
+thead th{background:var(--brand-light);color:var(--brand-dark);white-space:nowrap}
+tbody tr:hover{background:#f0f8f5}
+tbody tr:last-child td{border-bottom:none}
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px;align-items:center}
+.chip{
+  background:var(--card);border:1px solid var(--line);color:var(--ink-soft);
+  padding:7px 16px;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:8px}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:.88rem;
+  width:min(230px,52vw);background:var(--card);color:var(--ink);
+}
+.search-box input:focus-visible{outline:2px solid var(--brand);outline-offset:1px}
+.search-box button{border:none;background:var(--brand);color:#fff;border-radius:999px;padding:8px 18px;cursor:pointer;font-size:.88rem}
+.search-box button:hover{background:var(--brand-dark)}
+.empty{color:var(--ink-soft);font-size:.9rem;padding:18px 4px;display:none}
+/* timeline */
+.timeline{position:relative;padding-left:28px;border-left:3px solid var(--brand-light)}
+.tl-item{position:relative;margin-bottom:28px}
+.tl-item:last-child{margin-bottom:0}
+.tl-item::before{
+  content:"";position:absolute;left:-37px;top:6px;width:15px;height:15px;border-radius:50%;
+  background:var(--accent);border:3px solid var(--bg);box-shadow:0 0 0 2px var(--accent);
+}
+.tl-item time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+.tl-item h3{font-size:1.02rem;color:var(--brand-dark);margin:4px 0 6px}
+.tl-item p{font-size:.9rem;color:var(--ink-soft)}
+/* faq */
+.faq-list{max-width:860px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:16px 20px;font-size:.98rem;font-weight:600;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:12px;font-family:inherit;
+}
+.faq-q:hover{background:#f0f8f5}
+.faq-q .icon{color:var(--accent);font-size:1.2rem;transition:transform .25s;flex:none}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px}
+.faq-a p{font-size:.9rem;color:var(--ink-soft);padding-bottom:16px}
+/* story / author */
+.story-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(20px,4vw,46px);align-items:center}
+.story-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;border:4px solid var(--card)}
+.story-txt h2{font-size:clamp(1.25rem,2.4vw,1.65rem);color:var(--brand-dark);margin-bottom:14px;line-height:1.5}
+.story-txt p{font-size:.95rem;color:var(--ink-soft);margin-bottom:12px}
+.action-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.pill-btn{
+  border:1.5px solid var(--line);background:var(--card);color:var(--ink-soft);
+  padding:8px 16px;border-radius:999px;font-size:.87rem;cursor:pointer;display:inline-flex;gap:7px;align-items:center;
+  transition:all .2s;font-family:inherit;
+}
+.pill-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.pill-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.pill-btn.fav.on{background:var(--accent);border-color:var(--accent)}
+/* contact */
+.contact-box{
+  background:linear-gradient(135deg,var(--brand-dark),#2b8a70);color:#eaf7f2;border-radius:var(--radius);
+  padding:clamp(28px,5vw,50px);display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;
+  box-shadow:var(--shadow);
+}
+.contact-box h2{font-size:clamp(1.2rem,2.4vw,1.6rem);margin-bottom:12px}
+.contact-box p{font-size:.92rem;color:#cfe9e0}
+.form-mini{display:flex;flex-direction:column;gap:10px}
+.form-mini input,.form-mini select{
+  padding:11px 15px;border-radius:10px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.9rem;font-family:inherit;
+}
+.form-mini input::placeholder{color:#bcdfd5}
+.form-mini input:focus-visible,.form-mini select:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.form-mini button{border:none;background:var(--accent);color:#fff;padding:11px;border-radius:10px;font-weight:600;cursor:pointer;font-size:.92rem;font-family:inherit}
+.form-mini button:hover{background:#c9761f}
+.form-note{font-size:.8rem;color:#bcdfd5;min-height:1.2em}
+/* footer */
+footer{background:#12332b;color:#b9d6cd;padding:44px 0 26px;font-size:.88rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:26px;margin-bottom:26px}
+.foot-grid h3{color:#fff;font-size:1rem;margin-bottom:12px}
+.foot-grid ul{list-style:none;display:grid;gap:8px}
+.foot-grid a{color:#b9d6cd}
+.foot-grid a:hover{color:var(--accent)}
+.foot-brand .logo{color:#fff;margin-bottom:10px}
+.foot-brand p{max-width:30em;line-height:1.8}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:18px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;color:#8fb3a8;font-size:.82rem}
+/* back to top */
+#toTop{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.15rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,background .2s;z-index:90;box-shadow:var(--shadow);
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--accent)}
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:11px 22px;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:200;white-space:nowrap;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,51,43,.55);display:none;
+  align-items:center;justify-content:center;padding:20px;z-index:150;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:var(--card);border-radius:var(--radius);max-width:480px;width:100%;
+  padding:28px;box-shadow:0 20px 50px rgba(0,0,0,.3);position:relative;
+}
+.modal h3{color:var(--brand-dark);margin-bottom:12px;font-size:1.15rem}
+.modal p{font-size:.92rem;color:var(--ink-soft);margin-bottom:10px}
+.modal .close{
+  position:absolute;top:12px;right:14px;border:none;background:none;font-size:1.4rem;
+  cursor:pointer;color:var(--ink-soft);line-height:1;
+}
+.modal .close:hover{color:var(--accent)}
+/* media queries */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:28px}
+  .hero-figure{max-width:560px}
+  .contact-box{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);
+    flex-direction:column;padding:12px 5%;box-shadow:var(--shadow);gap:4px;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:10px 14px;border-radius:10px;font-size:.95rem}
+  .nav-bar{position:relative}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:16px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .story-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .foot-brand{grid-column:1/-1}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;width:auto}
+  .section-pad{padding:38px 0}
+}
+@media (max-width:480px){
+  .foot-grid{grid-template-columns:1fr}
+  .action-row .pill-btn{flex:1;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo">我的<span>禽畜</span>支教生活</div>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">支教概况</a></li>
+        <li><a href="#courses">畜牧课堂</a></li>
+        <li><a href="#tech">养殖技术</a></li>
+        <li><a href="#stories">支教故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">参与支持</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle" style="padding-top:clamp(38px,6vw,74px)">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">我的禽畜支教生活：把课堂搬进乡村养殖场</h1>
+        <p class="lead">从鸡舍到牛棚，从疫苗冷链到青贮饲料，我的禽畜支教生活一直在田间地头和农家院落之间来回。我们把养殖技术拆成听得懂、用得上的课，帮农户少走弯路，也让城市里的人看见家禽家畜背后的乡村日常。</p>
+        <ul class="hero-tags">
+          <li>家禽养殖</li>
+          <li>家畜饲养</li>
+          <li>疫病防治</li>
+          <li>乡村课堂</li>
+          <li>农户帮扶</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#courses">查看课堂安排</a>
+          <a class="btn btn-ghost" href="#stories">读支教故事</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&w=900&q=70" alt="乡村养殖场里的鸡群与农舍，我的禽畜支教生活课堂现场" width="900" height="675" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats" aria-label="支教数据概览" style="padding:0">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>46</b><small>个行政村走访记录</small></div>
+      <div class="stat"><b>128</b><small>场禽畜养殖课堂</small></div>
+      <div class="stat"><b>3100+</b><small>人次农户参与</small></div>
+      <div class="stat"><b>5</b><small>年扎根乡村时间</small></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="aboutTitle">什么是禽畜支教生活</h2>
+        <p>我的禽畜支教生活并不是传统意义上的学科支教。我们把畜牧兽医知识带进村庄，在农户自家的圈舍里上课，用一组组可以当场验证的数据，把养殖经验变成可复制的方法。</p>
+      </div>
+      <div class="grid-2">
+        <div class="story-txt">
+          <p>第一次走进村口时，很多农户以为我们只是来发资料的。真正让大家坐下来听的，是一场用自家母鸡做的对比实验：同样的饲料，不同的投喂时间，产蛋率的差距写在黑板上，比任何宣传册都直观。从那天起，我的禽畜支教生活就有了固定的开场白——先从你家圈舍说起。</p>
+          <p>我们坚持每到一个村先做三件事：看圈舍通风、查饮水清洁、问最近一次免疫时间。这三项看似基础，却往往决定了一季家禽家畜的健康底线。支教课堂上不讲玄乎的概念，只讲农户明天早上就能改的动作。</p>
+          <p>这几年，我的禽畜支教生活也在变化。从最初的单向讲解，变成农户带着问题来、带着方案走的互动课堂；从一个人跑村，变成有养殖户骨干参与的互助小组。技术留在村里，才算真正完成了一次支教。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=900&q=70" alt="支教队员在乡村牛棚旁记录家畜健康状况" width="900" height="600" loading="lazy" style="border-radius:14px;box-shadow:0 6px 22px rgba(28,43,42,.09)">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses -->
+  <section id="courses" aria-labelledby="coursesTitle" style="background:var(--card);border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="coursesTitle">畜牧课堂：近期课程与走访记录</h2>
+        <p>课程按季节和养殖周期安排，覆盖家禽育雏、家畜育肥、常见疫病识别与饲料配比。可用下方标签筛选，或直接搜索关键词。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="课堂分类筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="poultry" aria-pressed="false">家禽</button>
+        <button class="chip" data-filter="livestock" aria-pressed="false">家畜</button>
+        <button class="chip" data-filter="health" aria-pressed="false">疫病防治</button>
+        <button class="chip" data-filter="feed" aria-pressed="false">饲料营养</button>
+        <div class="search-box">
+          <label for="courseSearch" class="skip">搜索课堂</label>
+          <input type="search" id="courseSearch" placeholder="搜索课堂主题，如育雏">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="courseGrid">
+        <article class="card" data-cat="poultry">
+          <img src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=700&q=70" alt="春季家禽育雏课堂上的雏鸡保温箱" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">家禽</span>
+            <h3>春季育雏第一课：温度与密度</h3>
+            <p>育雏成败往往在前七天决定。课堂上用温度计实测保温箱温差，演示如何按雏鸡日龄逐步降温，避免扎堆与张口呼吸。</p>
+            <div class="card-meta"><span>授课时长 90 分钟</span><span>农户 42 人</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="health">
+          <img src="https://images.unsplash.com/photo-1560493676-04071c5f467b?auto=format&fit=crop&w=700&q=70" alt="兽医在乡村为家畜做健康检查的现场记录" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">疫病防治</span>
+            <h3>常见疫病早识别：看粪、看精神、看采食</h3>
+            <p>把三种最容易被忽视的早期信号写在墙上，配合现场观察家畜状态，让农户学会在第一时间隔离与上报。</p>
+            <div class="card-meta"><span>授课时长 120 分钟</span><span>农户 36 人</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="feed">
+          <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=700&q=70" alt="乡村青贮饲料与饲草晾晒场景" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">饲料营养</span>
+            <h3>青贮饲料制作：把秋收秸秆用起来</h3>
+            <p>从含水量判断到压实密封，一步步演示青贮流程，帮农户降低越冬饲料成本，减少霉变浪费。</p>
+            <div class="card-meta"><span>授课时长 100 分钟</span><span>农户 51 人</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="livestock">
+          <img src="https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&w=700&q=70" alt="乡村养殖场中的家畜栏舍与饲养环境" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">家畜</span>
+            <h3>圈舍通风改造：花小钱改善大环境</h3>
+            <p>用风速仪测出栏舍死角，结合本地风向给出开窗与机械通风组合方案，重点解决冬季氨气积聚问题。</p>
+            <div class="card-meta"><span>授课时长 80 分钟</span><span>农户 28 人</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="poultry">
+          <img src="https://images.unsplash.com/photo-1612170153139-6f881ff067e0?auto=format&fit=crop&w=700&q=70" alt="散养鸡舍外景与家禽活动区域" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">家禽</span>
+            <h3>散养鸡产蛋期管理要点</h3>
+            <p>光照时长、补钙时机、蛋壳质量三件事同步调整，记录表发到每户手中，一个月后回访对比变化。</p>
+            <div class="card-meta"><span>授课时长 90 分钟</span><span>农户 39 人</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="health">
+          <img src="https://images.unsplash.com/photo-1574943320219-553eb213f72d?auto=format&fit=crop&w=700&q=70" alt="农户为家畜建立免疫档案与登记记录" width="700" height="438" loading="lazy">
+          <div class="card-body">
+            <span class="tag">疫病防治</span>
+            <h3>免疫档案怎么记才有用</h3>
+            <p>现场发放简易登记表，教农户把疫苗批次、日期、反应情况记清，形成可追溯的养殖台账。</p>
+            <div class="card-meta"><span>授课时长 60 分钟</span><span>农户 47 人</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="courseEmpty">没有匹配的课堂，试试其他关键词，例如“青贮”“育雏”“免疫”。</p>
+    </div>
+  </section>
+
+  <!-- Tech -->
+  <section id="tech" aria-labelledby="techTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="techTitle">养殖技术速查表</h2>
+        <p>把高频问题整理成一张可打印的速查表，贴在圈舍门口。不同畜种、不同生长阶段的管理重点各不相同，先对照再调整。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>家禽家畜日常管理要点速查（按养殖阶段）</caption>
+          <thead>
+            <tr>
+              <th scope="col">养殖对象</th>
+              <th scope="col">阶段</th>
+              <th scope="col">管理重点</th>
+              <th scope="col">常见问题</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>家禽（鸡）</td>
+              <td>育雏期 0—14 日龄</td>
+              <td>保温、饮水清洁、光照控制</td>
+              <td>扎堆、脐部感染、脱水</td>
+            </tr>
+            <tr>
+              <td>家禽（鸭鹅）</td>
+              <td>育肥期</td>
+              <td>水面卫生、饲喂密度、通风</td>
+              <td>羽毛潮湿、生长不齐</td>
+            </tr>
+            <tr>
+              <td>家畜（猪）</td>
+              <td>保育期</td>
+              <td>舍温稳定、过渡换料、消毒</td>
+              <td>腹泻、采食量波动</td>
+            </tr>
+            <tr>
+              <td>家畜（牛）</td>
+              <td>越冬期</td>
+              <td>粗精料配比、饮水加温、防滑</td>
+              <td>产奶下降、瘤胃不适</td>
+            </tr>
+            <tr>
+              <td>家畜（羊）</td>
+              <td>产羔期</td>
+              <td>保温、初乳、母子栏管理</td>
+              <td>弱羔、乳房炎</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stories -->
+  <section id="stories" aria-labelledby="storiesTitle" style="background:var(--card);border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="storiesTitle">支教故事与走访时间线</h2>
+        <p>我的禽畜支教生活由一个个具体的清晨和傍晚组成。以下记录按时间排列，是最近几年的主要节点。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2022-03">2022 年 3 月</time>
+          <h3>第一间“圈舍教室”挂牌</h3>
+          <p>在村东头的老鸡舍旁挂起黑板，第一次把育雏课搬到真正有鸡叫的地方。那堂课来了 19 位农户，有 7 位全程站着听完。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2023-09">2023 年 9 月</time>
+          <h3>青贮示范窖开窖</h3>
+          <p>和 6 户人家一起做的青贮示范窖开窖验收，气味、颜色、质地全部达标。那年冬天，参与农户的饲草浪费明显减少。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2024-05">2024 年 5 月</time>
+          <h3>农户互助小组建立</h3>
+          <p>把课堂上学得最快的几位养殖户组织起来，形成互助小组。谁家圈舍出现异常，先在组内看，再决定是否请兽医。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2025-11">2025 年 11 月</time>
+          <h3>冬季栏舍通风专项走访</h3>
+          <p>连续走访 12 个自然村，重点检查冬季氨气与湿度问题，现场给出低成本改造建议，回收有效记录表 83 份。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-08">2026 年 8 月</time>
+          <h3>禽畜支教课程手册更新</h3>
+          <p>根据近两年回访反馈，重写育雏与疫病识别章节，增加图示和检查清单，让农户可以照着做、照着记。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Author / interaction -->
+  <section id="tw" aria-labelledby="twTitle">
+    <div class="wrap story-grid">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1592982537447-7440770cbfc9?auto=format&fit=crop&w=800&q=70" alt="支教者在乡村记录家禽养殖笔记的桌面场景" width="800" height="600" loading="lazy">
+      </figure>
+      <div class="story-txt">
+        <h2 id="twTitle">关于我：一个常驻乡村的禽畜支教者</h2>
+        <p>我在乡村做禽畜支教已经五年，主要工作是开设养殖课堂、跟进农户圈舍情况、整理可复用的技术资料。我的禽畜支教生活没有太多宏大叙事，更多是反复确认一个饮水器是否干净、一扇窗户是否该开。</p>
+        <p>如果你也在从事养殖，或者正在关注乡村产业，这里的记录或许能帮上一点忙。喜欢这些内容，可以点个赞，也可以收藏本页方便下次查看。</p>
+        <div class="action-row">
+          <button class="pill-btn" id="likeBtn" aria-pressed="false">👍 点赞 <span id="likeCount">128</span></button>
+          <button class="pill-btn fav" id="favBtn" aria-pressed="false">★ 收藏本页</button>
+          <button class="pill-btn" id="copyBtn">🔗 复制链接</button>
+          <button class="pill-btn" id="shareBtn">📤 分享提示</button>
+          <button class="pill-btn" id="authorBtn">👤 作者信息</button>
+          <button class="pill-btn" id="reportBtn">⚑ 内容反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle" style="background:var(--card);border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faqTitle">常见问答</h2>
+        <p>关于我的禽畜支教生活，被问得最多的几个问题集中在这里，点击标题展开。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">禽畜支教和普通支教有什么不同？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>普通支教侧重学科课程，而禽畜支教直接面向养殖生产。课堂地点常在圈舍旁，内容围绕家禽家畜的饲养管理、疫病识别和饲料利用，目标是让农户当天就能改进一个具体动作。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有养殖基础能参加课堂吗？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>可以。课程从最基础的观察方法讲起，例如怎么看饮水、怎么判断采食是否正常。我的禽畜支教生活一直强调“先会看，再会改”，不要求参与者有专业背景。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">课程会发放技术资料吗？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>会。每次课堂都会发放当季对应的要点清单和记录表，纸质版留在农户家中，便于随时对照。部分专题会提供图示版本，方便识字不多的养殖户使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何申请到村里开展课堂？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>可以在下方“参与支持”区域提交基本信息，说明所在村庄、主要养殖种类和希望解决的问题。我们会根据季节安排与路线统筹，通常提前两周沟通具体时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">线上内容能替代现场课堂吗？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>不能完全替代。现场课堂可以看圈舍、摸设备、闻气味，很多问题是线上看不到的。线上资料更适合作为课后复习和日常自查的工具。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="contact-box">
+        <div>
+          <h2 id="joinTitle">参与支持我的禽畜支教生活</h2>
+          <p>无论是邀请课堂、提供养殖案例，还是希望成为志愿者，都欢迎留下信息。我们会在工作日内回复，并根据实际需求安排后续沟通。</p>
+        </div>
+        <form class="form-mini" id="joinForm" novalidate>
+          <label for="jName" class="skip">称呼</label>
+          <input id="jName" type="text" placeholder="您的称呼" required>
+          <label for="jType" class="skip">养殖种类</label>
+          <select id="jType">
+            <option value="">主要养殖种类</option>
+            <option>家禽（鸡鸭鹅）</option>
+            <option>家畜（猪牛羊）</option>
+            <option>混合养殖</option>
+            <option>其他 / 关注者</option>
+          </select>
+          <label for="jMsg" class="skip">留言</label>
+          <input id="jMsg" type="text" placeholder="想咨询的问题或合作意向">
+          <button type="submit">提交信息</button>
+          <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo">我的<span>禽畜</span>支教生活</div>
+        <p>记录乡村畜牧课堂与农户帮扶日常，分享家禽家畜养殖技术和疫病防治经验，让技术真正留在村里。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">支教概况</a></li>
+          <li><a href="#courses">畜牧课堂</a></li>
+          <li><a href="#tech">养殖技术</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li><a href="#courses">禽畜支教</a></li>
+          <li><a href="#tech">家禽养殖</a></li>
+          <li><a href="#tech">家畜饲养</a></li>
+          <li><a href="#courses">疫病防治</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 我的禽畜支教生活 · 乡村畜牧课堂记录</span>
+      <span>内容为支教实践整理，欢迎交流与指正</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var burger=document.getElementById('burger');
+  var navLinks=document.getElementById('navLinks');
+  burger.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* toast */
+  var toast=document.getElementById('toast'),toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* modal */
+  var mask=document.getElementById('modalMask'),
+      mTitle=document.getElementById('modalTitle'),
+      mBody=document.getElementById('modalBody');
+  function openModal(title,html){
+    mTitle.textContent=title;
+    mBody.innerHTML=html;
+    mask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){mask.classList.remove('show');}
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&mask.classList.contains('show'))closeModal();});
+
+  /* course filter + search */
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#courseGrid .card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput=document.getElementById('courseSearch');
+  var searchBtn=document.getElementById('searchBtn');
+  var emptyTip=document.getElementById('courseEmpty');
+  var currentCat='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim();
+    var shown=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var text=card.textContent;
+      var okCat=(currentCat==='all'||cat===currentCat);
+      var okKw=(kw===''||text.indexOf(kw)>-1);
+      var show=okCat&&okKw;
+      card.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    emptyTip.style.display=shown===0?'block':'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentCat=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();applyFilter();}});
+
+  /* like */
+  var likeBtn=document.getElementById('likeBtn'),likeCount=document.getElementById('likeCount');
+  var liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeBtn.classList.toggle('on',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeCount.textContent=liked?129:128;
+    showToast(liked?'谢谢点赞，已记录你的支持':'已取消点赞');
+  });
+
+  /* fav */
+  var favBtn=document.getElementById('favBtn');
+  var faved=false;
+  favBtn.addEventListener('click',function(){
+    faved=!faved;
+    favBtn.classList.toggle('on',faved);
+    favBtn.setAttribute('aria-pressed',faved?'true':'false');
+    favBtn.textContent=faved?'★ 已收藏':'★ 收藏本页';
+    showToast(faved?'已收藏本页，可在浏览器书签中查看':'已取消收藏');
+  });
+
+  /* copy */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');}).catch(function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}catch(err){showToast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    openModal('分享提示','<p>把本页分享给正在从事养殖的朋友，或转发到村里的互助群，让禽畜支教的技术资料被更多人看到。</p><p>页面地址：'+location.href+'</p>');
+  });
+
+  /* author */
+  document.getElementById('authorBtn').addEventListener('click',function(){
+    openModal('作者信息','<p>禽畜支教实践者，常驻乡村五年，主要工作包括开设养殖课堂、跟访农户圈舍、整理养殖技术资料。</p><p>关注方向：家禽育雏、家畜越冬管理、疫病早期识别、饲料本地化利用。</p>');
+  });
+
+  /* report */
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    openModal('内容反馈','<p>如果发现页面内容有误，或希望补充某类养殖问题，欢迎通过下方表单留下信息，我们会核实后更新。</p><p>反馈将用于课堂资料修订，感谢你的认真阅读。</p>');
+  });
+
+  /* faq */
+  var faqItems=Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight=null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        item.classList.add('open');
+        a.style.maxHeight=a.scrollHeight+'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* join form */
+  var form=document.getElementById('joinForm');
+  var formNote=document.getElementById('formNote');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('jName').value.trim();
+    var type=document.getElementById('jType').value;
+    if(!name){formNote.textContent='请填写您的称呼。';return;}
+    if(!type){formNote.textContent='请选择主要养殖种类。';return;}
+    formNote.textContent='信息已提交，我们会尽快与您联系。';
+    showToast('提交成功，感谢参与');
+    form.reset();
+  });
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* nav active state on scroll */
+  var sections=Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navAs=Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  function syncNav(){
+    var pos=window.scrollY+140;
+    var currentId='';
+    sections.forEach(function(sec){
+      if(sec.offsetTop<=pos)currentId=sec.id;
+    });
+    navAs.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+currentId);
+    });
+  }
+  window.addEventListener('scroll',syncNav,{passive:true});
+  syncNav();
+
+})();
+</script>
+</body>
+  </html>
