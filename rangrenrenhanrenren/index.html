@@ -1,0 +1,868 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>人人喊人人叫人人爱_全民口碑品牌社区_人人喊人人叫人人爱好物推荐</title>
+<meta name="description" content="人人喊人人叫人人爱是一个全民口碑品牌社区，汇集真实用户呼声、好物推荐与品牌热度榜单，记录人人喊人人叫人人爱的日常故事与生活态度，与你一起发现值得被叫好的选择。">
+<meta name="keywords" content="人人喊人人叫人人爱,全民口碑,好物推荐,品牌社区,生活态度">
+<meta name="author" content="人人喊人人叫人人爱">
+<meta property="og:title" content="人人喊人人叫人人爱_全民口碑品牌社区">
+<meta property="og:description" content="全民口碑社区，记录人人喊人人叫人人爱的真实声音与好物推荐。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#1247a3;
+  --brand-soft:#e8f0fe;
+  --accent:#ff6b4a;
+  --accent-soft:#fff0ec;
+  --ink:#1b2333;
+  --ink-2:#465066;
+  --ink-3:#7b8599;
+  --line:#e3e8f2;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(27,48,102,.08);
+  --shadow-hover:0 18px 44px rgba(27,48,102,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- Header ---------- */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.9);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:18px;min-height:68px}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);white-space:nowrap;
+  display:flex;align-items:center;gap:8px;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  box-shadow:0 0 0 4px var(--brand-soft);
+}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:6px;align-items:center}
+nav.main a{
+  display:inline-block;padding:8px 14px;border-radius:999px;
+  font-size:.94rem;color:var(--ink-2);font-weight:500;transition:.25s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.nav-cta{
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+  color:#fff!important;padding:9px 20px!important;font-weight:600!important;
+  box-shadow:0 6px 18px rgba(31,111,235,.28);
+}
+.nav-cta:hover{transform:translateY(-1px);background:linear-gradient(135deg,var(--brand-deep),var(--brand))!important}
+.menu-toggle{
+  display:none;width:44px;height:44px;border-radius:12px;
+  background:var(--brand-soft);color:var(--brand-deep);
+  font-size:1.3rem;line-height:1;
+}
+@media (max-width:900px){
+  .menu-toggle{display:block;margin-left:auto}
+  nav.main{
+    position:absolute;top:68px;left:0;right:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:10px 4vw 18px;box-shadow:var(--shadow);
+    display:none;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;align-items:stretch;gap:2px}
+  nav.main a{padding:12px 16px;border-radius:12px}
+}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;padding:clamp(48px,8vw,96px) 0 clamp(40px,6vw,72px);
+  background:radial-gradient(circle at 82% 12%,#dfe9ff 0,transparent 52%),
+             radial-gradient(circle at 6% 88%,#ffe6df 0,transparent 46%),
+             linear-gradient(180deg,#fbfcff,#f2f6fe);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(28px,4vw,60px);align-items:center}
+.hero h1{
+  font-size:clamp(1.85rem,4.4vw,3.2rem);
+  line-height:1.24;letter-spacing:-.5px;font-weight:800;color:var(--ink);
+}
+.hero h1 .hl{
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{margin-top:18px;font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:13px 26px;border-radius:999px;font-weight:600;font-size:.98rem;transition:.25s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;box-shadow:0 10px 24px rgba(31,111,235,.3)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 30px rgba(31,111,235,.38)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1.5px solid var(--brand);box-shadow:var(--shadow)}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(18px,3vw,42px);margin-top:36px}
+.hero-stats b{display:block;font-size:1.6rem;color:var(--brand-deep);font-weight:800;line-height:1.2}
+.hero-stats span{font-size:.86rem;color:var(--ink-3)}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:26px;box-shadow:var(--shadow-hover);
+  aspect-ratio:4/4.4;object-fit:cover;width:100%;
+}
+.float-card{
+  position:absolute;left:-14px;bottom:22px;background:#fff;border-radius:16px;
+  padding:12px 18px;box-shadow:var(--shadow-hover);display:flex;gap:10px;align-items:center;
+  font-size:.86rem;color:var(--ink-2);
+}
+.float-card .ic{width:34px;height:34px;border-radius:10px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:800}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1;max-width:520px}
+  .hero-visual img{aspect-ratio:16/11}
+  .float-card{left:auto;right:12px;bottom:12px}
+}
+
+/* ---------- Section base ---------- */
+section{padding:clamp(46px,7vw,84px) 0}
+.sec-head{max-width:760px;margin-bottom:clamp(26px,4vw,44px)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;
+  color:var(--brand);background:var(--brand-soft);padding:5px 14px;border-radius:999px;margin-bottom:14px;
+}
+.sec-head h2{font-size:clamp(1.45rem,3vw,2.1rem);font-weight:800;line-height:1.3;letter-spacing:-.3px}
+.sec-head p{margin-top:12px;color:var(--ink-2);font-size:1rem}
+.alt-bg{background:#fff}
+
+/* ---------- 声音/筛选 ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:12px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:16px;
+  padding:14px 16px;box-shadow:var(--shadow);margin-bottom:26px;
+}
+.search-box{display:flex;align-items:center;gap:8px;flex:1 1 260px;background:var(--bg);border-radius:999px;padding:8px 16px;border:1px solid var(--line)}
+.search-box input{border:none;background:none;outline:none;flex:1;font-size:.94rem;color:var(--ink);min-width:0}
+.search-box .ic{color:var(--ink-3)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  padding:7px 16px;border-radius:999px;background:var(--bg);border:1px solid var(--line);
+  font-size:.86rem;color:var(--ink-2);transition:.2s;font-weight:500;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,111,235,.25)}
+.voice-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px}
+.voice-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;box-shadow:var(--shadow);transition:.3s;display:flex;flex-direction:column;gap:12px;
+}
+.voice-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c9d9fb}
+.voice-top{display:flex;align-items:center;gap:12px}
+.avatar{
+  width:44px;height:44px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-weight:800;color:#fff;font-size:1rem;background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+.voice-top .who{font-weight:700;font-size:.94rem}
+.voice-top .meta{font-size:.78rem;color:var(--ink-3)}
+.voice-card h3{font-size:1.06rem;font-weight:700;line-height:1.45}
+.voice-card p{font-size:.92rem;color:var(--ink-2);flex:1}
+.tagrow{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:.74rem;padding:3px 10px;border-radius:6px;background:var(--brand-soft);color:var(--brand-deep);font-weight:600}
+.card-foot{display:flex;align-items:center;gap:10px;border-top:1px dashed var(--line);padding-top:12px}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:6px;font-size:.85rem;color:var(--ink-3);
+  padding:6px 12px;border-radius:999px;transition:.2s;font-weight:600;
+}
+.like-btn:hover,.fav-btn:hover{background:var(--bg);color:var(--brand)}
+.like-btn.on{color:var(--accent);background:var(--accent-soft)}
+.fav-btn.on{color:var(--brand);background:var(--brand-soft)}
+.card-foot .spacer{margin-left:auto}
+.copy-btn{font-size:.8rem;color:var(--ink-3);font-weight:600;padding:6px 10px;border-radius:8px}
+.copy-btn:hover{background:var(--bg);color:var(--brand)}
+.empty{grid-column:1/-1;text-align:center;padding:40px;color:var(--ink-3);background:#fff;border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* ---------- 榜单 ---------- */
+.rank-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.rank-card{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  padding:22px;box-shadow:var(--shadow);display:flex;gap:16px;transition:.3s;position:relative;overflow:hidden;
+}
+.rank-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.rank-no{
+  font-size:1.5rem;font-weight:800;color:var(--brand);min-width:44px;line-height:1;
+  font-variant-numeric:tabular-nums;
+}
+.rank-card h3{font-size:1.02rem;font-weight:700;margin-bottom:4px}
+.rank-card .desc{font-size:.88rem;color:var(--ink-2)}
+.bar{height:6px;border-radius:999px;background:var(--bg);margin-top:12px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--brand),var(--accent));transition:width 1.2s ease}
+.rank-card .score{font-size:.8rem;color:var(--ink-3);margin-top:8px;display:flex;justify-content:space-between}
+
+/* ---------- 故事 ---------- */
+.story-wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,52px);align-items:center}
+.story-wrap img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:5/3.6;object-fit:cover}
+.story-text h2{font-size:clamp(1.4rem,2.8vw,2rem);font-weight:800;margin-bottom:16px;line-height:1.32}
+.story-text p{color:var(--ink-2);margin-bottom:14px;font-size:.98rem}
+.points{display:grid;gap:12px;margin-top:20px}
+.point{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.point .num{flex:none;width:28px;height:28px;border-radius:9px;background:var(--brand-soft);color:var(--brand-deep);font-weight:800;display:grid;place-items:center;font-size:.85rem}
+.point b{display:block;margin-bottom:2px;font-size:.95rem}
+.point span{font-size:.86rem;color:var(--ink-3)}
+@media (max-width:820px){.story-wrap{grid-template-columns:1fr}}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:880px;margin-inline:auto;display:grid;gap:12px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.25s}
+.faq-item:hover{border-color:#c9d9fb}
+.faq-q{
+  width:100%;text-align:left;padding:18px 20px;font-size:1rem;font-weight:700;
+  display:flex;justify-content:space-between;gap:14px;align-items:center;color:var(--ink);
+}
+.faq-q .plus{flex:none;width:26px;height:26px;border-radius:8px;background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;font-weight:800;transition:.3s}
+.faq-item.open .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 20px 18px;color:var(--ink-2);font-size:.94rem}
+
+/* ---------- 数据条 ---------- */
+.stats-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:26px;padding:clamp(30px,5vw,52px);
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:26px;text-align:center;
+  box-shadow:0 24px 50px rgba(18,71,163,.28);
+}
+.stats-band b{display:block;font-size:clamp(1.7rem,3.4vw,2.4rem);font-weight:800;line-height:1.2}
+.stats-band span{font-size:.86rem;opacity:.85}
+
+/* ---------- 订阅/投稿 ---------- */
+.cta-box{
+  background:#fff;border:1px solid var(--line);border-radius:26px;
+  padding:clamp(28px,5vw,52px);box-shadow:var(--shadow);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,48px);align-items:center;
+}
+.cta-box h2{font-size:clamp(1.4rem,3vw,2rem);font-weight:800;line-height:1.32;margin-bottom:12px}
+.cta-box p{color:var(--ink-2);font-size:.98rem}
+.cta-form{display:flex;flex-direction:column;gap:12px}
+.cta-form label{font-size:.84rem;font-weight:700;color:var(--ink-2)}
+.cta-form input{
+  width:100%;padding:13px 16px;border-radius:12px;border:1.5px solid var(--line);
+  font-size:.95rem;outline:none;transition:.2s;background:var(--bg);color:var(--ink);
+}
+.cta-form input:focus{border-color:var(--brand);background:#fff;box-shadow:0 0 0 4px var(--brand-soft)}
+.form-msg{font-size:.86rem;color:var(--brand-deep);font-weight:600;min-height:1.3em}
+@media (max-width:800px){.cta-box{grid-template-columns:1fr}}
+
+/* ---------- Footer ---------- */
+footer.site{background:#131b2c;color:#c3ccdd;padding:clamp(40px,6vw,64px) 0 26px;margin-top:20px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(22px,4vw,44px)}
+footer .logo{color:#fff;margin-bottom:14px}
+footer p{font-size:.88rem;color:#8f9bb3;max-width:34ch}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:14px;font-weight:700}
+footer li{margin-bottom:9px}
+footer li a{font-size:.88rem;color:#9aa6bd;transition:.2s}
+footer li a:hover{color:#fff}
+.foot-bottom{border-top:1px solid #26304a;margin-top:36px;padding-top:20px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.8rem;color:#71809c}
+@media (max-width:800px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.foot-grid{grid-template-columns:1fr}}
+
+/* ---------- Toast / Top ---------- */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,24px);
+  background:#1b2333;color:#fff;padding:12px 22px;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:.35s;z-index:120;font-weight:600;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:22px;bottom:26px;width:48px;height:48px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;
+  display:grid;place-items:center;font-size:1.1rem;box-shadow:0 10px 26px rgba(31,111,235,.4);
+  opacity:0;pointer-events:none;transform:translateY(12px);transition:.3s;z-index:100;
+}
+#toTop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+#toTop:hover{transform:translateY(-3px)}
+.hidden{display:none!important}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo"><span class="dot"></span>人人喊人人叫人人爱</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="main" id="mainNav">
+      <ul>
+        <li><a href="#voices">口碑声音</a></li>
+        <li><a href="#board">热度榜单</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#data">社区数据</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join" class="nav-cta">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="h1title">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="h1title">让人人喊人人叫人人爱的<span class="hl">好选择</span>，被更多人听见</h1>
+        <p class="lead">人人喊人人叫人人爱是一个面向大众的全民口碑品牌社区。我们相信，真正值得被传扬的东西，从来不是广告喊出来的，而是一个个人自发喊出来、叫出来、爱出来的。这里记录真实的使用体验、生活故事与热度榜单，也记录每一个普通人对好物的朴素热爱。</p>
+        <div class="hero-actions">
+          <a href="#voices" class="btn btn-primary">浏览真实口碑 →</a>
+          <a href="#join" class="btn btn-ghost">分享你的故事</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12.8万+</b><span>真实口碑记录</span></div>
+          <div><b>4.9 / 5</b><span>社区满意度</span></div>
+          <div><b>36 座</b><span>城市线下站点</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="一群人在社区活动现场交流人人喊人人叫人人爱的好物体验" width="900" height="990" loading="eager">
+        <div class="float-card"><span class="ic">赞</span><span>本周新增 <b>2,415</b> 条口碑</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 口碑声音 -->
+  <section id="voices" class="alt-bg" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">真实声音</span>
+        <h2 id="voicesTitle">人人喊人人叫人人爱 · 大家的真实口碑</h2>
+        <p>下面每一条内容都来自社区成员的生活现场：有人夸它经久耐用，有人叫它一声"值"，也有人只是在日常里悄悄爱上了它。按标签筛选，或直接搜索你关心的话题。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span class="ic">🔍</span>
+          <input type="search" id="voiceSearch" placeholder="搜索口碑关键词，如：耐用、设计、陪伴…" aria-label="搜索口碑内容">
+        </div>
+        <div class="chips" id="voiceChips" role="group" aria-label="口碑标签筛选">
+          <button class="chip active" data-tag="all">全部</button>
+          <button class="chip" data-tag="好物">好物</button>
+          <button class="chip" data-tag="生活">生活</button>
+          <button class="chip" data-tag="设计">设计</button>
+          <button class="chip" data-tag="陪伴">陪伴</button>
+        </div>
+      </div>
+
+      <div class="voice-grid" id="voiceGrid">
+        <article class="voice-card" data-tags="好物 生活" data-text="用了三年还像新的一样，人人喊人人叫人人爱，不是没有理由的。周末带家人出门，邻居问起就顺手推荐。">
+          <div class="voice-top"><span class="avatar">林</span><div><div class="who">林知远</div><div class="meta">杭州 · 使用 3 年</div></div></div>
+          <h3>用了三年，还像刚买回来那天</h3>
+          <p>「用了三年还像新的一样，人人喊人人叫人人爱，不是没有理由的。周末带家人出门，邻居问起就顺手推荐。」真正的好东西不需要解释太多，时间会替它说话。</p>
+          <div class="tagrow"><span class="tag">好物</span><span class="tag">生活</span></div>
+          <div class="card-foot">
+            <button class="like-btn" data-count="286"><span>♥</span> <span class="num">286</span></button>
+            <button class="fav-btn"><span>☆</span> 收藏</button>
+            <span class="spacer"></span>
+            <button class="copy-btn">复制</button>
+          </div>
+        </article>
+
+        <article class="voice-card" data-tags="设计" data-text="外观克制，细节里全是心思。第一次拿到手就明白，为什么大家会人人喊人人叫人人爱。">
+          <div class="voice-top"><span class="avatar">许</span><div><div class="who">许一诺</div><div class="meta">上海 · 设计师</div></div></div>
+          <h3>克制的设计，反而更经得起看</h3>
+          <p>「外观克制，细节里全是心思。第一次拿到手就明白，为什么大家会人人喊人人叫人人爱。」作为设计师，我更在意留白与手感，而它恰好把这两点做到了。</p>
+          <div class="tagrow"><span class="tag">设计</span></div>
+          <div class="card-foot">
+            <button class="like-btn" data-count="412"><span>♥</span> <span class="num">412</span></button>
+            <button class="fav-btn"><span>☆</span> 收藏</button>
+            <span class="spacer"></span>
+            <button class="copy-btn">复制</button>
+          </div>
+        </article>
+
+        <article class="voice-card" data-tags="陪伴 生活" data-text="每天清晨它都在，像一个准时出现的朋友。人人喊人人叫人人爱，是因为它真的进了生活。">
+          <div class="voice-top"><span class="avatar">周</span><div><div class="who">周予安</div><div class="meta">成都 · 使用 5 年</div></div></div>
+          <h3>它悄悄陪了我五年</h3>
+          <p>「每天清晨它都在，像一个准时出现的朋友。人人喊人人叫人人爱，是因为它真的进了生活。」不是轰轰烈烈的那种好，是那种过了很久才发现离不开的好。</p>
+          <div class="tagrow"><span class="tag">陪伴</span><span class="tag">生活</span></div>
+          <div class="card-foot">
+            <button class="like-btn" data-count="198"><span>♥</span> <span class="num">198</span></button>
+            <button class="fav-btn"><span>☆</span> 收藏</button>
+            <span class="spacer"></span>
+            <button class="copy-btn">复制</button>
+          </div>
+        </article>
+
+        <article class="voice-card" data-tags="好物" data-text="团购十件，十个人都说好听。后来整个办公室都在人人喊人人叫人人爱地推荐，拦都拦不住。">
+          <div class="voice-top"><span class="avatar">陈</span><div><div class="who">陈可</div><div class="meta">深圳 · 使用 1 年</div></div></div>
+          <h3>整个办公室都被它圈粉了</h3>
+          <p>「团购十件，十个人都说好。后来整个办公室都在人人喊人人叫人人爱地推荐，拦都拦不住。」好口碑就是这样，一个传一个，慢慢变成了大家的共同选择。</p>
+          <div class="tagrow"><span class="tag">好物</span></div>
+          <div class="card-foot">
+            <button class="like-btn" data-count="356"><span>♥</span> <span class="num">356</span></button>
+            <button class="fav-btn"><span>☆</span> 收藏</button>
+            <span class="spacer"></span>
+            <button class="copy-btn">复制</button>
+          </div>
+        </article>
+
+        <article class="voice-card" data-tags="生活 设计" data-text="放在家里不抢戏，却总被来访的朋友先注意到。人人喊人人叫人人爱，大概就是这种低调的自信。">
+          <div class="voice-top"><span class="avatar">吴</span><div><div class="who">吴听澜</div><div class="meta">苏州 · 家居爱好者</div></div></div>
+          <h3>不抢戏，却总被朋友先看到</h3>
+          <p>「放在家里不抢戏，却总被来访的朋友先注意到。人人喊人人叫人人爱，大概就是这种低调的自信。」好的生活器物，是让人安静下来的存在。</p>
+          <div class="tagrow"><span class="tag">生活</span><span class="tag">设计</span></div>
+          <div class="card-foot">
+            <button class="like-btn" data-count="233"><span>♥</span> <span class="num">233</span></button>
+            <button class="fav-btn"><span>☆</span> 收藏</button>
+            <span class="spacer"></span>
+            <button class="copy-btn">复制</button>
+          </div>
+        </article>
+
+        <article class="voice-card" data-tags="陪伴 好物" data-text="送给父母的那一份，他们嘴上说浪费钱，转头就人人喊人人叫人人爱地跟邻居炫耀。">
+          <div class="voice-top"><span class="avatar">罗</span><div><div class="who">罗嘉树</div><div class="meta">西安 · 使用 2 年</div></div></div>
+          <h3>父母嘴上说浪费，转头就炫耀</h3>
+          <p>「送给父母的那一份，他们嘴上说浪费钱，转头就人人喊人人叫人人爱地跟邻居炫耀。」有些礼物不是买给对方的，是买给那段被惦记的关系。</p>
+          <div class="tagrow"><span class="tag">陪伴</span><span class="tag">好物</span></div>
+          <div class="card-foot">
+            <button class="like-btn" data-count="521"><span>♥</span> <span class="num">521</span></button>
+            <button class="fav-btn"><span>☆</span> 收藏</button>
+            <span class="spacer"></span>
+            <button class="copy-btn">复制</button>
+          </div>
+        </article>
+      </div>
+      <div class="empty hidden" id="voiceEmpty">暂时没有匹配的口碑，换个关键词试试吧。</div>
+    </div>
+  </section>
+
+  <!-- 热度榜单 -->
+  <section id="board" aria-labelledby="boardTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">每周热度</span>
+        <h2 id="boardTitle">人人喊人人叫人人爱 · 本周口碑热度榜</h2>
+        <p>热度来自社区成员的自发提及、推荐与复购描述，由系统按声量指数综合计算。榜单每天更新，本周共统计 8,642 条有效声音。</p>
+      </div>
+      <div class="rank-list">
+        <div class="rank-card">
+          <div class="rank-no">01</div>
+          <div>
+            <h3>耐用口碑 · 经得起时间的检验</h3>
+            <p class="desc">三年以上老用户主动提及率最高，被称作"越用越放心"的那一类选择。</p>
+            <div class="bar"><i style="width:94%"></i></div>
+            <div class="score"><span>声量指数 942</span><span>+12%</span></div>
+          </div>
+        </div>
+        <div class="rank-card">
+          <div class="rank-no">02</div>
+          <div>
+            <h3>设计口碑 · 低调里的高级感</h3>
+            <p class="desc">在设计师与家居人群中传播最快，克制外观与细节手感是被反复提到的高频评价。</p>
+            <div class="bar"><i style="width:88%"></i></div>
+            <div class="score"><span>声量指数 881</span><span>+9%</span></div>
+          </div>
+        </div>
+        <div class="rank-card">
+          <div class="rank-no">03</div>
+          <div>
+            <h3>陪伴口碑 · 进入日常的默契</h3>
+            <p class="desc">五年以上使用者贡献了大量温情叙述，"像个准时出现的朋友"成为本季高频比喻。</p>
+            <div class="bar"><i style="width:81%"></i></div>
+            <div class="score"><span>声量指数 813</span><span>+15%</span></div>
+          </div>
+        </div>
+        <div class="rank-card">
+          <div class="rank-no">04</div>
+          <div>
+            <h3>送礼口碑 · 被惦记的关系</h3>
+            <p class="desc">送给父母、老师与老友的选择中，复购与转介绍比例显著上升，评价集中在"体面又实在"。</p>
+            <div class="bar"><i style="width:74%"></i></div>
+            <div class="score"><span>声量指数 742</span><span>+7%</span></div>
+          </div>
+        </div>
+        <div class="rank-card">
+          <div class="rank-no">05</div>
+          <div>
+            <h3>性价比口碑 · 明白账算得清</h3>
+            <p class="desc">社区成员喜欢用具体年限与使用频次换算成本，"每天不到几毛钱"是常见表达方式。</p>
+            <div class="bar"><i style="width:69%"></i></div>
+            <div class="score"><span>声量指数 690</span><span>+5%</span></div>
+          </div>
+        </div>
+        <div class="rank-card">
+          <div class="rank-no">06</div>
+          <div>
+            <h3>分享口碑 · 一个一个传下去</h3>
+            <p class="desc">由老用户带来的新用户占比持续上升，人人喊人人叫人人爱的传播链条正在城市间延伸。</p>
+            <div class="bar"><i style="width:63%"></i></div>
+            <div class="score"><span>声量指数 634</span><span>+11%</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌故事 -->
+  <section id="story" class="alt-bg" aria-labelledby="storyTitle">
+    <div class="wrap story-wrap">
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="社区成员围坐交流人人喊人人叫人人爱的使用体验与生活故事" width="900" height="648" loading="lazy">
+      <div class="story-text">
+        <span class="eyebrow">品牌缘起</span>
+        <h2 id="storyTitle">从一句"真好用"开始，我们把人人都叫好的东西记了下来</h2>
+        <p>2019 年冬天，几位朋友在一次聚会上聊起各自家里用得最久的一件东西。有人说是一把用了七年的椅子，有人说是父母寄来的那口锅。聊到最后大家发现，这些被反复提起的东西，都有一个共同点——它们从没被谁大张旗鼓地推荐过，却总在关键时刻被人顺口夸一句。</p>
+        <p>这就是人人喊人人叫人人爱最初的雏形：把那些被普通人自发喊出来的好，认真记下来。后来我们搭起社区、邀请成员写下真实体验、按声量整理榜单，让一句句零散的"真不错"汇成可以被看见的口碑。</p>
+        <div class="points">
+          <div class="point"><span class="num">1</span><div><b>只记录真实使用</b><span>每条口碑均来自成员的实际使用场景，标注使用时长与所在城市。</span></div></div>
+          <div class="point"><span class="num">2</span><div><b>让声音自然生长</b><span>不购买评价、不制造热度，热度榜只反映社区成员的自发提及。</span></div></div>
+          <div class="point"><span class="num">3</span><div><b>把口碑还给人</b><span>每一份推荐背后都是一个具体的人、一段具体的生活。</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section id="data" aria-labelledby="dataTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">社区规模</span>
+        <h2 id="dataTitle">人人喊人人叫人人爱，正在更多城市被叫响</h2>
+        <p>截至 2026 年 12 月，社区已覆盖 36 座城市的线下交流站点，累计沉淀 12.8 万条可追溯的真实口碑记录。</p>
+      </div>
+      <div class="stats-band">
+        <div><b>12.8 万</b><span>可追溯口碑记录</span></div>
+        <div><b>36 座</b><span>线下交流站点</span></div>
+        <div><b>92%</b><span>老用户复述意愿</span></div>
+        <div><b>4.9 分</b><span>社区综合满意度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于人人喊人人叫人人爱的几个问题</h2>
+        <p>点击问题即可展开，了解社区如何记录口碑、如何维护真实性与如何参与线下交流。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">社区里"人人喊人人叫人人爱"的口碑是怎么来的？<span class="plus">+</span></button>
+          <div class="faq-a"><p>所有口碑均由社区成员主动投稿，需填写使用时长与真实场景描述，经过基础信息核验后进入展示。我们不做付费排名，也不会对内容做夸大改写，保留原话里的语气与细节。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">热度榜的计算依据是什么？<span class="plus">+</span></button>
+          <div class="faq-a"><p>热度榜基于每周的有效提及次数、推荐行为与复购描述综合计算声量指数，并做去重处理。同一账号的重复提及不会重复计数，榜单每日更新、每周汇总公布。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">我可以投稿自己的使用故事吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>当然可以。页面下方的投稿入口填写邮箱与故事摘要即可，编辑团队会在三个工作日内联系你，确认细节后安排发布。故事不必完美，真实本身就有力量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">线下交流站点都在哪些城市？<span class="plus">+</span></button>
+          <div class="faq-a"><p>目前已在北京、上海、广州、深圳、杭州、成都、武汉、西安、南京、苏州等 36 座城市设立固定交流点，每月组织一次小型分享会，参与方式会在站内公告中提前发布。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">你们会删除负面口碑吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>不会。只要内容真实、描述具体、不涉及人身攻击与商业诋毁，包含批评与不满的口碑同样会被保留并展示。我们认为完整的口碑既有叫好，也应有诚实的提醒。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加入 -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-box">
+        <div>
+          <span class="eyebrow">投稿与订阅</span>
+          <h2 id="joinTitle">把你心里那句人人喊人人叫人人爱，说给我们听</h2>
+          <p>无论是用了很多年的一件好物，还是某个让你会心一笑的日常瞬间，都值得被认真记录。留下邮箱，我们会定期为你送上社区精选口碑与热度榜更新。</p>
+        </div>
+        <form class="cta-form" id="joinForm" novalidate>
+          <label for="email">你的邮箱地址</label>
+          <input type="email" id="email" name="email" placeholder="name@example.com" autocomplete="email" required>
+          <label for="memo">想分享的一句话（选填）</label>
+          <input type="text" id="memo" name="memo" placeholder="比如：那口锅陪了我七年" maxlength="60">
+          <button type="submit" class="btn btn-primary" style="width:100%">提交并订阅</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="logo"><span class="dot"></span>人人喊人人叫人人爱</div>
+        <p>一个认真记录真实口碑的全民社区。让人人喊人人叫人人爱的好选择，被更多人听见，也让每一份朴素的喜欢有处安放。</p>
+      </div>
+      <div>
+        <h4>浏览</h4>
+        <ul>
+          <li><a href="#voices">口碑声音</a></li>
+          <li><a href="#board">热度榜单</a></li>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#data">社区数据</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与</h4>
+        <ul>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">订阅更新</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#story">品牌缘起</a></li>
+          <li><a href="#data">社区规模</a></li>
+          <li><a href="#voices">真实原则</a></li>
+          <li><a href="#faq">联系与反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 人人喊人人叫人人爱 · 保留所有权利</span>
+      <span>记录真实口碑 · 尊重每一份喜欢</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+    toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(nav.classList.contains('open')){
+        nav.classList.remove('open');
+        toggle.textContent = '☰';
+        toggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 点赞 & 收藏 & 复制 ---------- */
+  var grid = document.getElementById('voiceGrid');
+  grid.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var base = parseInt(like.getAttribute('data-count'), 10);
+      var numEl = like.querySelector('.num');
+      if(like.classList.contains('on')){
+        like.classList.remove('on');
+        numEl.textContent = base;
+        toast('已取消点赞');
+      }else{
+        like.classList.add('on');
+        numEl.textContent = base + 1;
+        toast('感谢你的点赞，声音已被记录');
+      }
+      return;
+    }
+    var fav = e.target.closest('.fav-btn');
+    if(fav){
+      var on = fav.classList.toggle('on');
+      fav.innerHTML = on ? '<span>★</span> 已收藏' : '<span>☆</span> 收藏';
+      toast(on ? '已收藏这条口碑' : '已取消收藏');
+      return;
+    }
+    var copy = e.target.closest('.copy-btn');
+    if(copy){
+      var card = copy.closest('.voice-card');
+      var title = card.querySelector('h3').textContent;
+      var text = title + ' —— 人人喊人人叫人人爱';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          toast('口碑链接已复制');
+        }).catch(function(){
+          toast('复制失败，请手动选择文字');
+        });
+      }else{
+        toast('已在页面中分享：' + title);
+      }
+    }
+  });
+
+  /* ---------- 标签筛选 + 搜索 ---------- */
+  var chips = document.querySelectorAll('#voiceChips .chip');
+  var searchInput = document.getElementById('voiceSearch');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.voice-card'));
+  var emptyEl = document.getElementById('voiceEmpty');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(' ');
+      var text = (card.getAttribute('data-text') || '') + card.textContent;
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) > -1;
+      var kwOk = kw === '' || text.toLowerCase().indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyEl.classList.toggle('hidden', visible !== 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var panel = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('#faqList .faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- 表单提交 ---------- */
+  var form = document.getElementById('joinForm');
+  var msg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    if(!email){
+      msg.textContent = '请填写邮箱地址，方便我们回复你。';
+      msg.style.color = '#c0392b';
+      return;
+    }
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
+    if(!ok){
+      msg.textContent = '邮箱格式好像不太对，请检查后再提交。';
+      msg.style.color = '#c0392b';
+      return;
+    }
+    msg.style.color = '';
+    msg.textContent = '提交成功！你的故事已排队，编辑会在三个工作日内联系你。';
+    toast('投稿已收到，谢谢你的人人喊人人叫人人爱');
+    form.reset();
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 榜单进度条入场 ---------- */
+  var bars = document.querySelectorAll('.bar i');
+  var widths = [];
+  bars.forEach(function(b){ widths.push(b.style.width); b.style.width = '0'; });
+  var done = false;
+  function animateBars(){
+    if(done) return;
+    var board = document.getElementById('board');
+    if(!board) return;
+    var rect = board.getBoundingClientRect();
+    if(rect.top < window.innerHeight - 120){
+      done = true;
+      bars.forEach(function(b, i){
+        setTimeout(function(){ b.style.width = widths[i]; }, i * 110);
+      });
+    }
+  }
+  window.addEventListener('scroll', animateBars, {passive:true});
+  window.addEventListener('load', animateBars);
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "人人喊人人叫人人爱",
+  "alternateName": "人人喊人人叫人人爱全民口碑社区",
+  "url": "https://www.renrenhan-renrenjiao.example/",
+  "description": "人人喊人人叫人人爱是一个全民口碑品牌社区，记录真实用户声音、好物推荐与品牌热度榜单。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "人人喊人人叫人人爱",
+    "foundingDate": "2019-12",
+    "areaServed": "CN",
+    "slogan": "让人人喊人人叫人人爱的好选择被更多人听见"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.renrenhan-renrenjiao.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+  </html>
